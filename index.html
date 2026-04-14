@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoveSafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <h1>MoveSafe</h1>
+      <p>Accessible step-free navigation</p>
+    </header>
+
+    <nav class="stage-nav stage-nav--scroll" aria-label="Screens">
+      <button class="stage-tab active" data-stage="0" type="button">Home</button>
+      <button class="stage-tab" data-stage="1" type="button">Location</button>
+      <button class="stage-tab" data-stage="2" type="button">Profile</button>
+      <button class="stage-tab" data-stage="3" type="button">Route</button>
+      <button class="stage-tab" data-stage="4" type="button">Help</button>
+      <button class="stage-tab" data-stage="5" type="button">Chat</button>
+      <button class="stage-tab" data-stage="6" type="button">Assist</button>
+      <button class="stage-tab" data-stage="7" type="button">Reroute</button>
+      <button class="stage-tab" data-stage="8" type="button">Alt routes</button>
+      <button class="stage-tab" data-stage="9" type="button">To Elev B</button>
+      <button class="stage-tab" data-stage="10" type="button">At Elev B</button>
+      <button class="stage-tab" data-stage="11" type="button">Live cam</button>
+      <button class="stage-tab" data-stage="12" type="button">Board</button>
+      <button class="stage-tab" data-stage="13" type="button">On train</button>
+      <button class="stage-tab" data-stage="14" type="button">McGill P</button>
+      <button class="stage-tab" data-stage="15" type="button">McGill B1</button>
+      <button class="stage-tab" data-stage="16" type="button">Trip done</button>
+      <button class="stage-tab" data-stage="17" type="button">Indoor</button>
+      <button class="stage-tab" data-stage="18" type="button">Lifts</button>
+      <button class="stage-tab" data-stage="19" type="button">Exit hub</button>
+    </nav>
+    <div class="flow-controls" aria-label="Screen navigation">
+      <button id="prev-stage" class="flow-btn" type="button">Previous</button>
+      <p id="stage-indicator" class="stage-indicator">Screen 1 of 20</p>
+      <button id="next-stage" class="flow-btn" type="button">Next</button>
+    </div>
+
+    <main id="main-content" class="device-stage" aria-label="MoveSafe app">
+      <section aria-labelledby="phone-preview-title" class="device-column phone-column">
+        <h2 id="phone-preview-title" class="sr-only">MoveSafe mobile app</h2>
+        <article class="device-frame phone-frame" role="region" aria-label="Mobile screen">
+          <div class="phone-shell">
+            <div class="screen-content ms-shell">
+              <h3 id="phone-title" class="sr-only">MoveSafe</h3>
+              <div id="phone-content" class="stage-content ms-stage" aria-live="polite"></div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
